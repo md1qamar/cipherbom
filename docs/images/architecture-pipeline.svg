@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img" aria-label="cipherbom Deterministic Analysis Pipeline">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b2330" stroke-width="0.7" />
+    </pattern>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" />
+    </marker>
+  </defs>
+
+  <rect width="1040" height="440" rx="12" fill="#0b0f17" stroke="#232c3b" stroke-width="1.5" />
+  <rect width="1040" height="440" rx="12" fill="url(#grid)" opacity="0.55" />
+
+  <!-- Top Editorial Header -->
+  <text x="32" y="38" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.01em">Deterministic Zero-LLM Analysis Pipeline</text>
+  <text x="32" y="58" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Multi-surface static extraction &#x2192; Unified algorithm &amp; OID classification &#x2192; CycloneDX 1.6 CBOM, SARIF &amp; regression gate</text>
+  <rect x="850" y="24" width="158" height="26" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1" />
+  <text x="929" y="41" text-anchor="middle" fill="#38bdf8" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="600">100% LOCAL · ZERO API</text>
+
+  <!-- Column 1: Extractors -->
+  <text x="32" y="92" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.06em">01 / EXTRACTORS</text>
+
+  <!-- Card 1A: TS/JS AST -->
+  <rect x="32" y="104" width="290" height="92" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <rect x="32" y="104" width="4" height="92" rx="2" fill="#38bdf8" />
+  <text x="50" y="126" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">TypeScript / JS AST</text>
+  <text x="308" y="126" text-anchor="end" fill="#38bdf8" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">astScanner.ts</text>
+  <text x="50" y="147" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5">Resolves local const bindings &amp; scopes across</text>
+  <text x="50" y="164" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5">node:crypto, WebCrypto, JWT, static IVs, PRNG</text>
+  <text x="50" y="184" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10">.ts  .tsx  .js  .mjs  .cjs</text>
+
+  <!-- Card 1B: ASN.1 DER -->
+  <rect x="32" y="210" width="290" height="92" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <rect x="32" y="210" width="4" height="92" rx="2" fill="#a78bfa" />
+  <text x="50" y="232" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">ASN.1 BER/DER Inspector</text>
+  <text x="308" y="232" text-anchor="end" fill="#a78bfa" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">asn1.ts</text>
+  <text x="50" y="253" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5">Decodes X.509, SPKI, PKCS#8 OIDs, RSA modulus</text>
+  <text x="50" y="270" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5">bits, JWK/JWKS, OpenSSH wire keys &amp; leaks</text>
+  <text x="50" y="290" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10">.pem  .crt  .key  .jwk  .pub</text>
+
+  <!-- Card 1C: Multi-Stack & Infra -->
+  <rect x="32" y="316" width="290" height="92" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <rect x="32" y="316" width="4" height="92" rx="2" fill="#f59e0b" />
+  <text x="50" y="338" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">Polyglot, TLS &amp; Deps</text>
+  <text x="308" y="338" text-anchor="end" fill="#f59e0b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">configScanner.ts</text>
+  <text x="50" y="359" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5">Audits Python, Go, Nginx/Envoy ssl_protocols,</text>
+  <text x="50" y="376" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5">ciphers, hybrid curves &amp; crypto manifests</text>
+  <text x="50" y="396" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10">.py  .go  .conf  package.json  Cargo.toml</text>
+
+  <!-- Connectors Col 1 -> Col 2 -->
+  <path d="M 322 150 L 364 150 L 364 235 L 392 235" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrCyan)" />
+  <path d="M 322 256 L 392 256" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrCyan)" />
+  <path d="M 322 362 L 364 362 L 364 277 L 392 277" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrCyan)" />
+
+  <!-- Column 2: Classifier & Gate Engine -->
+  <text x="400" y="92" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.06em">02 / CLASSIFIER &amp; POLICY GATE</text>
+
+  <rect x="400" y="104" width="286" height="304" rx="8" fill="#111827" stroke="#334155" stroke-width="1.4" />
+  <rect x="400" y="104" width="286" height="38" rx="8" fill="#172033" />
+  <rect x="400" y="132" width="286" height="10" fill="#172033" />
+  <text x="418" y="128" fill="#f8fafc" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">Normalizer, Exposure &amp; Score</text>
+  <text x="670" y="128" text-anchor="end" fill="#38bdf8" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">catalog.ts</text>
+
+  <!-- 5 compact rows inside Col 2 -->
+  <rect x="416" y="156" width="254" height="36" rx="5" fill="#1c1118" stroke="#881337" stroke-width="1" />
+  <text x="428" y="178" fill="#fda4af" font-family="SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">BROKEN_CLASSICAL</text>
+  <text x="658" y="178" text-anchor="end" fill="#fb7185" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">-15 / -25 pts</text>
+
+  <rect x="416" y="200" width="254" height="36" rx="5" fill="#1f160d" stroke="#92400e" stroke-width="1" />
+  <text x="428" y="222" fill="#fcd34d" font-family="SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">SHOR_VULNERABLE_KEX</text>
+  <text x="658" y="222" text-anchor="end" fill="#f59e0b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">-8 pts (HNDL)</text>
+
+  <rect x="416" y="244" width="254" height="36" rx="5" fill="#191528" stroke="#5b21b6" stroke-width="1" />
+  <text x="428" y="266" fill="#c4b5fd" font-family="SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">LATTICE_EXPOSED</text>
+  <text x="658" y="266" text-anchor="end" fill="#a78bfa" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">-4 pts</text>
+
+  <rect x="416" y="288" width="254" height="36" rx="5" fill="#0d221c" stroke="#065f46" stroke-width="1" />
+  <text x="428" y="310" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">HYBRID_AGILE / SAFE</text>
+  <text x="658" y="310" text-anchor="end" fill="#34d399" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">0 penalty</text>
+
+  <line x1="416" y1="338" x2="670" y2="338" stroke="#232c3b" stroke-width="1" />
+  <text x="416" y="360" fill="#e2e8f0" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">Policy Evaluator (scanner.ts)</text>
+  <text x="416" y="378" fill="#94a3b8" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">--fail-on  --min-score  --require-hybrid</text>
+  <text x="416" y="395" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5">Score 0&#x2013;100 (Grade A&#x2013;F) &#x2192; PASS | WARN | FAIL</text>
+
+  <!-- Connectors Col 2 -> Col 3 -->
+  <path d="M 686 174 L 748 174" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrEmerald)" />
+  <path d="M 686 256 L 748 256" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrEmerald)" />
+  <path d="M 686 346 L 748 346" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrEmerald)" />
+
+  <!-- Column 3: Outputs -->
+  <text x="756" y="92" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.06em">03 / ARTIFACTS &amp; GATES</text>
+
+  <rect x="756" y="104" width="252" height="88" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <text x="772" y="128" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">CycloneDX 1.6 CBOM</text>
+  <text x="772" y="148" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">Standard cryptographic-asset inventory</text>
+  <text x="772" y="164" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">with OIDs, parameters &amp; file lines</text>
+  <text x="772" y="182" fill="#34d399" font-family="SFMono-Regular, Consolas, monospace" font-size="10">--format cbom  |  cbom.ts</text>
+
+  <rect x="756" y="206" width="252" height="92" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <text x="772" y="230" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">SARIF 2.1.0 &amp; PR Reports</text>
+  <text x="772" y="250" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">GitHub Code Scanning annotations,</text>
+  <text x="772" y="266" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">Markdown PR tables &amp; JSON telemetry</text>
+  <text x="772" y="286" fill="#38bdf8" font-family="SFMono-Regular, Consolas, monospace" font-size="10">--format sarif | markdown | json</text>
+
+  <rect x="756" y="312" width="252" height="96" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <text x="772" y="336" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">PR Diff &amp; Agent Skill Gate</text>
+  <text x="772" y="356" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">Multiset CBOM regression diffing +</text>
+  <text x="772" y="372" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">SKILL.md guardrails for coding agents</text>
+  <text x="772" y="394" fill="#f59e0b" font-family="SFMono-Regular, Consolas, monospace" font-size="10">cipherbom diff --fail-on-regression</text>
+</svg>

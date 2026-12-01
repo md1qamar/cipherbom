@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 295" width="1040" height="295" role="img" aria-label="Pull Request CBOM Diff Regression Gate Workflow">
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185" />
+    </marker>
+    <marker id="arrOk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" />
+    </marker>
+  </defs>
+
+  <rect width="1040" height="295" rx="12" fill="#0b0f17" stroke="#232c3b" stroke-width="1.5" />
+
+  <text x="32" y="36" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">PR &amp; AI Agent Regression Gate (cipherbom diff)</text>
+  <text x="32" y="56" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">Compare live branch changes against a sealed CycloneDX 1.6 baseline to block new cryptographic debt before merge</text>
+
+  <!-- Step 1: Baseline -->
+  <rect x="32" y="84" width="224" height="176" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <text x="48" y="108" fill="#38bdf8" font-family="SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">1. MAIN BASELINE</text>
+  <text x="48" y="130" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">Seal CycloneDX CBOM</text>
+  <rect x="48" y="144" width="192" height="44" rx="5" fill="#090d14" stroke="#1e293b" />
+  <text x="58" y="162" fill="#7ee787" font-family="SFMono-Regular, Consolas, monospace" font-size="10">cipherbom scan .</text>
+  <text x="58" y="178" fill="#94a3b8" font-family="SFMono-Regular, Consolas, monospace" font-size="10">  --format cbom --out base.json</text>
+  <text x="48" y="212" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">Records baseline score,</text>
+  <text x="48" y="229" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">algorithms, keys &amp; line refs.</text>
+
+  <line x1="256" y1="172" x2="294" y2="172" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrBlue)" />
+
+  <!-- Step 2: PR / Agent Change -->
+  <rect x="302" y="84" width="236" height="176" rx="8" fill="#111827" stroke="#283548" stroke-width="1.2" />
+  <text x="318" y="108" fill="#f59e0b" font-family="SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">2. PR OR AGENT EDIT</text>
+  <text x="318" y="130" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">Developer / Coding Agent</text>
+  <text x="318" y="156" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11.5">Modifies auth, TLS, or keys:</text>
+  <rect x="318" y="168" width="204" height="58" rx="5" fill="#090d14" stroke="#1e293b" />
+  <text x="328" y="186" fill="#fda4af" font-family="SFMono-Regular, Consolas, monospace" font-size="10">+ createHash('md5')</text>
+  <text x="328" y="202" fill="#fcd34d" font-family="SFMono-Regular, Consolas, monospace" font-size="10">+ rsa.GenerateKey(1024)</text>
+  <text x="328" y="218" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, monospace" font-size="10">+ X25519MLKEM768</text>
+  <text x="318" y="246" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10">Verified locally or via CI</text>
+
+  <line x1="538" y1="172" x2="576" y2="172" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrBlue)" />
+
+  <!-- Step 3: Multiset Diff -->
+  <rect x="584" y="84" width="206" height="176" rx="8" fill="#111827" stroke="#334155" stroke-width="1.4" />
+  <text x="600" y="108" fill="#a78bfa" font-family="SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">3. MULTISET DIFF</text>
+  <text x="600" y="130" fill="#f1f5f9" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">diffCboms(base, pr)</text>
+  <text x="600" y="158" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">&#x2022; Added crypto assets</text>
+  <text x="600" y="177" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">&#x2022; Removed / fixed assets</text>
+  <text x="600" y="196" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">&#x2022; Score delta calculation</text>
+  <text x="600" y="215" fill="#94a3b8" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">&#x2022; New CRITICAL/HIGH flag</text>
+  <text x="600" y="246" fill="#38bdf8" font-family="SFMono-Regular, Consolas, monospace" font-size="10">--fail-on-regression</text>
+
+  <!-- Branches -->
+  <path d="M 790 140 L 824 140 L 824 126 L 844 126" fill="none" stroke="#fb7185" stroke-width="1.8" marker-end="url(#arrRed)" />
+  <path d="M 790 204 L 824 204 L 824 218 L 844 218" fill="none" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrOk)" />
+
+  <!-- Fail Box -->
+  <rect x="852" y="88" width="156" height="76" rx="8" fill="#2a1019" stroke="#f43f5e" stroke-width="1.2" />
+  <text x="930" y="114" text-anchor="middle" fill="#fda4af" font-family="SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">FAIL · EXIT 1</text>
+  <text x="930" y="134" text-anchor="middle" fill="#fecdd3" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">New broken, Shor-KEX</text>
+  <text x="930" y="150" text-anchor="middle" fill="#fecdd3" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">or lattice-only asset</text>
+
+  <!-- Pass Box -->
+  <rect x="852" y="180" width="156" height="76" rx="8" fill="#062e23" stroke="#10b981" stroke-width="1.2" />
+  <text x="930" y="206" text-anchor="middle" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">PASS · EXIT 0</text>
+  <text x="930" y="226" text-anchor="middle" fill="#a7f3d0" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">Zero regressions or</text>
+  <text x="930" y="242" text-anchor="middle" fill="#a7f3d0" font-family="-apple-system, Segoe UI, sans-serif" font-size="11">remediated to safe/hybrid</text>
+</svg>
