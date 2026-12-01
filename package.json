@@ -1,0 +1,50 @@
+{
+  "name": "cipherbom",
+  "version": "0.1.0",
+  "description": "Zero-LLM Cryptographic Bill of Materials (CycloneDX 1.6 CBOM), quantum & lattice exposure analyzer, ASN.1 PEM/JWK inspector, and crypto-agility gate.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "cipherbom": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "keywords": [
+    "cbom",
+    "cryptography",
+    "post-quantum",
+    "pqc",
+    "cyclonedx",
+    "crypto-agility",
+    "static-analysis",
+    "asn1",
+    "sarif",
+    "ai-agents",
+    "agent-skills",
+    "security",
+    "cli",
+    "typescript"
+  ],
+  "author": "md1qamar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2"
+  }
+}
